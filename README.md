@@ -1,10 +1,6 @@
-   NotaUsta
-  Geliştirici: Ömer POLAT
-  Destekleyen: https://www.muzikogretmenleriyiz.biz
-
-
+Geliştirici : Ömer POLAT
+Destekleyen : www.muzikogretmenleriyiz.biz
 WHAT IS NOTAUSTA & HOW TO PLAY?
-
 
 1. WHAT IS NOTAUSTA?
 
@@ -15,10 +11,6 @@ fun, visual, and rewarding.
 
 It features 5 progressive musical worlds and 20 interactive levels
 suited for both beginners and advancing music learners.
-
-Developer    : Ömer POLAT
-Supported by : www.muzikogretmenleriyiz.biz
-
 
 2. THE 5 WORLDS & SPECIAL MODES
 
@@ -48,7 +40,6 @@ Supported by : www.muzikogretmenleriyiz.biz
    Accessible from the map's Piano button. Switch between Treble and
    Bass clef, play keys to see live staff positions, and practice
    alongside the built-in 60–120 BPM metronome.
-
 
 3. HOW TO PLAY
 
@@ -97,10 +88,6 @@ Hem yeni başlayanlar hem de müzik bilgilerini hızlandırmak isteyen
 öğrenciler için seviye seviye ilerleyen 5 farklı müzik dünyası ve
 toplam 20 interaktif bölümden oluşur.
 
-Geliştirici : Ömer POLAT
-Destekleyen : www.muzikogretmenleriyiz.biz
-
-
 2. UYGULAMADAKİ 5 DÜNYA VE ÖZEL MODLAR
 
 1) Sol Anahtarı Vadisi (4 Bölüm):
@@ -131,7 +118,6 @@ Destekleyen : www.muzikogretmenleriyiz.biz
    seçerek tuşlara bastığınızda notanın portede nerede durduğunu ve
    sesini anında görebilir, yerleşik metronomla (60–120 BPM) pratik
    yapabilirsiniz.
-
 
 3. NASIL OYNANIR?
 
