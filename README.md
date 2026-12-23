@@ -75,6 +75,8 @@ Step 6 - Theme, Language & Notation System:
   - Selecting English automatically switches note names to A - B - C
     letter notation, while Turkish switches to Do - Re - Mi solfege
 
+    Click to play : https://notausta.ai.studio/
+
 NOTAUSTA NEDİR & NASIL OYNANIR? (TÜRKÇE)
 
 1. NOTAUSTA NEDİR?
@@ -156,4 +158,4 @@ Adım 6 - Tema, Dil ve Nota Sistemi:
     A - B - C (harf) moduna, Türkçe seçildiğinde Do - Re - Mi (solfej)
     moduna geçer; isterseniz Profil ayarlarından manuel de seçebilirsiniz.
     (you can also customize this manually anytime in Profile settings).
-====================================================================
+Oynamak İçin Tıklayınız : https://notausta.ai.studio/
