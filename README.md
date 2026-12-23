@@ -158,4 +158,5 @@ Adım 6 - Tema, Dil ve Nota Sistemi:
     A - B - C (harf) moduna, Türkçe seçildiğinde Do - Re - Mi (solfej)
     moduna geçer; isterseniz Profil ayarlarından manuel de seçebilirsiniz.
     (you can also customize this manually anytime in Profile settings).
+    
 Oynamak İçin Tıklayınız : https://notausta.ai.studio/
