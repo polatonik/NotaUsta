@@ -1,0 +1,6 @@
+{
+  "name": "NotaUsta - Müzik & Ritim Mobil Oyunu",
+  "description": "Sol ve Fa anahtarı, nota süreleri, ritim ve kulak eğitimi oyunu. Ömer POLAT tarafından geliştirildi, www.muzikogretmenleriyiz.biz tarafından desteklenmektedir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

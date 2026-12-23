@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81" />
+      <stop offset="55%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Safe-zone background squircle -->
+  <rect width="512" height="512" rx="124" fill="url(#bg)" />
+  <rect x="18" y="18" width="476" height="476" rx="108" fill="none" stroke="#818cf8" stroke-opacity="0.28" stroke-width="6" />
+
+  <!-- Subtle 5 Staff Lines aligned to the Treble Clef -->
+  <g stroke="#38bdf8" stroke-width="4" stroke-opacity="0.28" stroke-linecap="round">
+    <line x1="74" y1="186" x2="438" y2="186" />
+    <line x1="74" y1="226" x2="438" y2="226" />
+    <line x1="74" y1="266" x2="438" y2="266" />
+    <line x1="74" y1="306" x2="438" y2="306" />
+    <line x1="74" y1="346" x2="438" y2="346" />
+  </g>
+
+  <!-- Accurate Classical Treble Clef (Sol Anahtarı) centered on Line 2 (y = 306) -->
+  <g transform="translate(173, 86) scale(1.6667)" filter="url(#shadow)">
+    <path
+      d="M 37 190 C 38 205, 59 206, 60 186 L 46 48 C 44 26, 52 12, 58 12"
+      fill="none"
+      stroke="url(#gold)"
+      stroke-width="5.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 58 12 C 68 12, 72 30, 65 52 C 58 72, 34 92, 22 114 C 12 132, 18 156, 44 159 C 69 162, 82 144, 77 125 C 72 108, 54 105, 43 113 C 33 121, 34 137, 46 142"
+      fill="none"
+      stroke="url(#gold)"
+      stroke-width="7.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="38" cy="186" r="8" fill="url(#gold)" />
+  </g>
+
+  <!-- Playful Star Sparkles -->
+  <path d="M126 128 L131 112 L136 128 L152 133 L136 138 L131 154 L126 138 L110 133 Z" fill="#fef08a" />
+  <circle cx="384" cy="148" r="10" fill="#38bdf8" />
+  <circle cx="390" cy="368" r="13" fill="#facc15" opacity="0.85" />
+</svg>
