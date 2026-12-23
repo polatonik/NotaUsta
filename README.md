@@ -1,6 +1,6 @@
 Geliştirici : Ömer POLAT
 Destekleyen : www.muzikogretmenleriyiz.biz
-WHAT IS NOTAUSTA & HOW TO PLAY?
+
 
 1. WHAT IS NOTAUSTA?
 
