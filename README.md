@@ -1,8 +1,6 @@
-====================================================
-  NotaUsta - Masaüstü HTML Sürümü (Çevrimdışı)
+   NotaUsta
   Geliştirici: Ömer POLAT
   Destekleyen: https://www.muzikogretmenleriyiz.biz
-====================================================
 
 TÜRKÇE KULLANIM:
 1. Bu ZIP dosyasını bilgisayarınızda bir klasöre çıkarın.
